@@ -3,6 +3,7 @@
   "botName": "IT Support Assistant",
   "welcomeMessage": "สวัสดีครับ! ผมคือผู้ช่วย AI ด้าน IT Support พร้อมช่วยแก้ไขปัญหาคอมพิวเตอร์ ระบบเครือข่าย อีเมล และซอฟต์แวร์ต่างๆ ภายในองค์กร พิมพ์คำถามหรือเลือกหัวข้อแนะนำด้านล่างได้เลยครับ",
   "contact": {
+    "adminName": "นางสาวปาตีฮะห์ เบ๊าะปาแต",
     "phone": "02-000-0000 ต่อ 101 (ตัวอย่าง)",
     "lineId": "@it-support-example",
     "lineUrl": "https://line.me/R/ti/p/@it-support-example",

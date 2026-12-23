@@ -26,6 +26,7 @@ const orgNameEl = document.getElementById('orgName');
 const contactBtn = document.getElementById('contactBtn');
 const contactModal = document.getElementById('contactModal');
 const closeModalBtn = document.getElementById('closeModalBtn');
+const contactAdminEl = document.getElementById('contactAdmin');
 const contactPhoneEl = document.getElementById('contactPhone');
 const contactLineEl = document.getElementById('contactLine');
 const contactEmailEl = document.getElementById('contactEmail');
@@ -405,6 +406,7 @@ function applyConfig(cfg) {
   }
 
   const c = cfg.contact || {};
+  contactAdminEl.textContent = c.adminName || '-';
   contactPhoneEl.textContent = c.phone || '-';
   contactPhoneEl.href = c.phone ? `tel:${c.phone.replace(/[^0-9+]/g, '')}` : '#';
 
